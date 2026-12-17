@@ -45,4 +45,4 @@ The website is responsive on PC, tablet and phone. The apps require internet acc
 
 ## Where do I report a problem?
 
-Open a [GitHub issue](https://github.com/HackerMustafaKali/btc-terminal/issues) with your platform, app version, time zone and a description of what happened. Remove wallet addresses, email addresses and other private information from screenshots before posting.
+Open a [GitHub issue](https://github.com/BTCTerminal/btc-terminal/issues) with your platform, app version, time zone and a description of what happened. Remove wallet addresses, email addresses and other private information from screenshots before posting.

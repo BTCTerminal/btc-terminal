@@ -98,7 +98,7 @@ It is a market-awareness and risk-discipline tool. You remain responsible for ev
 ## Support and feedback
 
 - Product questions: use the [official website](https://getbtcterminal.surge.sh/)
-- Bug reports and feature requests: [open an issue](https://github.com/HackerMustafaKali/btc-terminal/issues)
+- Bug reports and feature requests: [open an issue](https://github.com/BTCTerminal/btc-terminal/issues)
 - Before reporting a data issue, include your platform, app version, time zone and a screenshot with private information removed.
 
 ## Repository notice
