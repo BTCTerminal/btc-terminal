@@ -16,6 +16,14 @@
 
 ---
 
+## In 10 seconds
+
+- **Who it is for:** Bitcoin traders who want risk, positioning and macro timing in one place — not ten tabs.
+- **What you get:** BTC Risk Advisor, crowd vs whales, Fed/macro alerts, NYSE bells and a 48-hour impact map, on **Android + Windows**.
+- **Price:** **$10 USDT once** (BNB Smart Chain, BEP-20 only). No subscription, no second payment for the other platform.
+- **Trust:** No price predictions, no auto-trading, no seed phrases or exchange keys. Stale data is labelled, never shown as live.
+- **Check before you buy:** [FAQ](docs/FAQ.md) · [Trust & transparency](docs/TRUST.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md) · [Changelog](docs/CHANGELOG.md)
+
 ## Why ₿Ter>_?
 
 Markets do not move on price alone. They move on positioning, liquidity, macro releases, funding, fear and the behaviour of large traders.
