@@ -37,7 +37,7 @@ No. It evaluates risk conditions using ATR, volatility, expected value after fee
 
 ## What happens when data becomes stale?
 
-The app labels stale data. If Risk Advisor data is older than 30 minutes, it forces **NO TRADE**.
+The app labels stale data. If Risk Advisor data is older than 30 minutes, it pauses the risk assessment and clearly marks the data as stale.
 
 ## Does it work everywhere?
 

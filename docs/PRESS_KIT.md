@@ -8,7 +8,7 @@
 
 Read the crowd. Follow the capital.
 
-BTC Terminal brings the signals around price into one focused instrument: a BTC Risk Advisor that returns TRADE, NO TRADE or PAPER ONLY with its math shown; retail and top-trader positioning; funding and open interest; whale capital rotation; FedWatch, FOMC, CPI and NFP alerts; NYSE open/close bells; and a 48-hour market impact map.
+BTC Terminal brings the signals around price into one focused instrument: a BTC Risk Advisor that shows a clear risk status with its math explained; retail and top-trader positioning; funding and open interest; whale capital rotation; FedWatch, FOMC, CPI and NFP alerts; NYSE open/close bells; and a 48-hour market impact map.
 
 One $10 USDT payment unlocks both the Android app and the Windows PC app. There is no subscription, no auto-trading, and the app never asks for seed phrases or exchange keys.
 

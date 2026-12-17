@@ -28,7 +28,7 @@ Markets do not move on price alone. They move on positioning, liquidity, macro r
 
 | Feature | What it does |
 | --- | --- |
-| **BTC Risk Advisor** | A live risk card that returns **TRADE**, **NO TRADE** or **PAPER ONLY**, with ATR-based stop distance, volatility-scaled risk, expected value after fees, position size and margin. |
+| **BTC Risk Advisor** | A live risk card that shows a clear, explainable risk status with ATR-based stop distance, volatility-scaled risk, expected value after fees, position size and margin. |
 | **Explainable risk math** | The catch-up probability is a direct port of Bitcoin whitepaper §11. “Why this result?” shows the numbers and formulas in plain English. |
 | **Crowd vs whales** | Retail and top-trader long/short positioning, funding, open interest, whale capital rotation and Fear & Greed. |
 | **Fed and macro calendar** | FedWatch odds, FOMC, CPI and NFP, with 15-, 5- and 1-minute pre-release alerts for high-impact events. |
@@ -84,7 +84,7 @@ Read the full [payment and security guide](docs/PAYMENT_AND_SECURITY.md) before 
 - Yahoo Finance cross-market data
 - CME FedWatch mirror data
 
-Free feeds can occasionally lag or become unavailable. The app labels stale data instead of presenting it as live. If risk data is older than 30 minutes, the BTC Risk Advisor forces **NO TRADE**.
+Free feeds can occasionally lag or become unavailable. The app labels stale data instead of presenting it as live. If risk data is older than 30 minutes, the BTC Risk Advisor pauses the risk assessment and clearly marks the data as stale.
 
 ## What ₿Ter>_ does not do
 
@@ -101,6 +101,10 @@ It is a market-awareness and risk-discipline tool. You remain responsible for ev
 - Bug reports and feature requests: [open an issue](https://github.com/BTCTerminal/btc-terminal/issues)
 - Before reporting a data issue, include your platform, app version, time zone and a screenshot with private information removed.
 
+## Built on trust
+
+No price predictions. No auto-trading. No seed phrases or exchange keys. No fake testimonials, bought stars or hidden subscription. Data is labelled when stale, payment terms are public, and the roadmap and changelog are open for everyone to inspect. Read the full [Trust and Transparency](docs/TRUST.md) page.
+
 ## Follow the build
 
 If ₿Ter>_ is useful to you, **star this repository** and watch it for product updates. Stars help other Bitcoin and macro traders discover the terminal, and issues help shape the roadmap.
@@ -115,6 +119,6 @@ This repository is the public product and documentation home for ₿Ter>_. The c
 
 **₿Ter>_ — Read the crowd. Follow the capital.**
 
-[Official website](https://getbtcterminal.surge.sh/) · [Features](docs/FEATURES.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md)
+[Official website](https://getbtcterminal.surge.sh/) · [Features](docs/FEATURES.md) · [FAQ](docs/FAQ.md) · [Trust & transparency](docs/TRUST.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md)
 
 </div>

@@ -15,11 +15,11 @@ The Risk Advisor turns a trade idea into a disciplined risk check. It considers:
 
 The result is one of three states:
 
-- **TRADE** — the modelled risk conditions pass
-- **NO TRADE** — the conditions do not justify the risk
-- **PAPER ONLY** — observe or simulate rather than commit capital
+- Whether current conditions meet your modelled risk limits
+- Why the risk status changed, in plain language
+- When to wait, reduce size, or simply observe
 
-If the underlying data is older than 30 minutes, the advisor forces **NO TRADE**.
+If the underlying data is older than 30 minutes, the advisor pauses the risk assessment and clearly marks the data as stale.
 
 The advisor does not forecast price and does not place trades.
 
