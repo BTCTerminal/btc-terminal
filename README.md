@@ -24,6 +24,19 @@
 - **Trust:** No price predictions, no auto-trading, no seed phrases or exchange keys. Stale data is labelled, never shown as live.
 - **Check before you buy:** [FAQ](docs/FAQ.md) · [Trust & transparency](docs/TRUST.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md) · [Changelog](docs/CHANGELOG.md)
 
+## See it in action
+
+- **Watch the reel:** [“Price is not risk” on Instagram](https://www.instagram.com/reel/DhDirW7Pxl8/) — why risk status matters more than price alone.
+- **Visit the product page:** [getbtcterminal.surge.sh](https://getbtcterminal.surge.sh/) — Android + Windows, $10 USDT once.
+- **Follow the build:** [@btc_terminal on Instagram](https://www.instagram.com/btc_terminal/)
+
+| Screen | What you see |
+| --- | --- |
+| Risk card | Clear risk status, stop distance, position size and margin — explained in plain English |
+| Crowd vs whales | Retail vs top-trader positioning, funding and open interest |
+| Macro timing | FedWatch, CPI/NFP alerts and NYSE bells in PKT |
+| Impact map | Next 48 hours of market-moving events, hour by hour |
+
 ## Quick buyer answers
 
 - **Is it one payment for both apps?** Yes — $10 USDT once covers Android and Windows.
