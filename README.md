@@ -10,7 +10,7 @@
 [![Android](https://img.shields.io/badge/Android-8%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://getbtcterminal.surge.sh/)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11_x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://getbtcterminal.surge.sh/)
 
-[**Visit the official website →**](https://getbtcterminal.surge.sh/)
+[**Visit the official website →**](https://getbtcterminal.surge.sh/) · [**GitHub Pages landing page →**](https://btcterminal.github.io/btc-terminal/)
 
 </div>
 
@@ -101,6 +101,10 @@ It is a market-awareness and risk-discipline tool. You remain responsible for ev
 - Bug reports and feature requests: [open an issue](https://github.com/BTCTerminal/btc-terminal/issues)
 - Before reporting a data issue, include your platform, app version, time zone and a screenshot with private information removed.
 
+## Follow the build
+
+If ₿Ter>_ is useful to you, **star this repository** and watch it for product updates. Stars help other Bitcoin and macro traders discover the terminal, and issues help shape the roadmap.
+
 ## Repository notice
 
 This repository is the public product and documentation home for ₿Ter>_. The commercial Android and Windows applications are distributed through the official website after purchase; their source code and paid downloads are not published in this repository.
@@ -111,6 +115,6 @@ This repository is the public product and documentation home for ₿Ter>_. The c
 
 **₿Ter>_ — Read the crowd. Follow the capital.**
 
-[Official website](https://getbtcterminal.surge.sh/) · [Features](docs/FEATURES.md) · [FAQ](docs/FAQ.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md)
+[Official website](https://getbtcterminal.surge.sh/) · [Features](docs/FEATURES.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md)
 
 </div>
