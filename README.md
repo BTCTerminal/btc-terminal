@@ -24,6 +24,14 @@
 - **Trust:** No price predictions, no auto-trading, no seed phrases or exchange keys. Stale data is labelled, never shown as live.
 - **Check before you buy:** [FAQ](docs/FAQ.md) · [Trust & transparency](docs/TRUST.md) · [Payment & security](docs/PAYMENT_AND_SECURITY.md) · [Changelog](docs/CHANGELOG.md)
 
+## Quick buyer answers
+
+- **Is it one payment for both apps?** Yes — $10 USDT once covers Android and Windows.
+- **Do you need my keys?** No. No seed phrase, no exchange keys, no auto-trading.
+- **Which network?** USDT on BNB Smart Chain (BEP-20) only. Confirm the address on the official website before paying.
+- **What if data is stale?** The app labels it stale instead of showing it as live.
+- **Questions before buying?** Open a [Discussion](https://github.com/BTCTerminal/btc-terminal/discussions) or read the [FAQ](docs/FAQ.md).
+
 ## Why ₿Ter>_?
 
 Markets do not move on price alone. They move on positioning, liquidity, macro releases, funding, fear and the behaviour of large traders.
